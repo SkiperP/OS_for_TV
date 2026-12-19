@@ -24,6 +24,8 @@
 
 Справка Сбера: [переустановка прошивки](https://sberdevices.ru/help/tv/tv-troubleshooting/install-firmware/). Если модели нет в списке, звоните 900 или +7 495 500-55-50 и назовите марку, модель, месяц и год выпуска.
 
+Для модели `H-LED50BU7006` порядок очистки и запроса прошивки описан отдельно: [h-led50bu7006.md](h-led50bu7006.md).
+
 ## Android TV, Google TV, Яндекс ТВ и webOS
 
 1. Откройте поддержку Hyundai: [hyundai-electronics.com.ru/support/help](https://hyundai-electronics.com.ru/support/help/).

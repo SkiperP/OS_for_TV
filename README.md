@@ -18,9 +18,10 @@ LineageOS с интерфейсом Android TV есть только для ко
 ## Инструкции
 
 1. [Узнать модель и текущую систему телевизора](docs/identify-tv.md)
-2. [Установить LibreELEC на Raspberry Pi и подключить к Hyundai](docs/install-libreelec.md)
-3. [Обновить или переустановить официальную прошивку](docs/official-firmware.md)
-4. [Настроить Android TV или Google TV на самом телевизоре](docs/customize-android.md)
+2. [Hyundai H-LED50BU7006: очистка Android TV 11 и установка Lampa](docs/h-led50bu7006.md)
+3. [Установить LibreELEC на Raspberry Pi и подключить к Hyundai](docs/install-libreelec.md)
+4. [Обновить или переустановить официальную прошивку](docs/official-firmware.md)
+5. [Настроить Android TV или Google TV на самом телевизоре](docs/customize-android.md)
 
 ## Почему образ с GitHub ставится на отдельное устройство
 
